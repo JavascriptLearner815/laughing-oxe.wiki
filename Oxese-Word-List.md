@@ -1,0 +1,1 @@
+If you want to see the full Oxese word list, download the WordTheme app and [download the dictionary here](https://github.com/JavascriptLearner815/laughing-oxe/blob/a30d788acf134a21829040a4715deb6561a78243/Oxese_20220102_0858.wt).
